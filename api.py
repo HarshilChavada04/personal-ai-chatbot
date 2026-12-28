@@ -13,7 +13,8 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
-        "https://personal-ai-chatbot-frontends-6y7iuhr84-harshilc-projects7.vercel.app"
+        "https://personal-ai-chatbot-frontends-6y7iuhr84-harshilc-projects7.vercel.app",
+        "https://personal-ai-chatbot-frontends.vercel.app"
     ],
     allow_credentials=True,
     allow_methods=["*"],
